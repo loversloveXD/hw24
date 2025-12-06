@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects and Arrays</title>
+</head>
+<body>
+    <h1>Objects and Arrays Demo</h1>
+    <div id="output"></div>
+
+    <script>
+        // Create an object
+        const student = {
+            name: "John",
+            age: 20,
+            grade: "A",
+            subject: "Math"
+        };
+
+        // Create an array
+        const fruits = ["Apple", "Banana", "Orange", "Grape", "Mango"];
+
+        // Display object keys and values
+        console.log("Object Keys:", Object.keys(student));
+        console.log("Object Values:", Object.values(student));
+        
+        // Access object by keys
+        let objDisplay = `<h2>Object Access by Keys:</h2>
+                         <p>Name: ${student.name}</p>
+                         <p>Age: ${student.age}</p>
+                         <p>Grade: ${student.grade}</p>`;
+
+        // Access array by index
+        let arrDisplay = `<h2>Array Access by Index:</h2>
+                         <p>First fruit (index 0): ${fruits[0]}</p>
+                         <p>Third fruit (index 2): ${fruits[2]}</p>`;
+
+        // Join array
+        let joinDisplay = `<h2>Array Join:</h2>
+                          <p>${fruits.join(", ")}</p>`;
+
+        // Pop function
+        let poppedItem = fruits.pop();
+        let popDisplay = `<h2>Array After Pop:</h2>
+                         <p>Removed: ${poppedItem}</p>
+                         <p>Remaining: ${fruits.join(", ")}</p>`;
+
+        // Display all
+        document.getElementById("output").innerHTML = objDisplay + arrDisplay + joinDisplay + popDisplay;
+    </script>
+</body>
+</html>
